@@ -10,7 +10,7 @@ a Hacker .
 
 ## $ tail -f current_focus.log
 
-hacking windows machines to prove that linux is better ( no need for prove but i hate windows ) . 
+Hacking Windows Machines To Prove That Linux Is Better ( No Need For Prove But I Hate Windows ) . 
 
 ## $ cat stack.txt
 
@@ -50,4 +50,4 @@ hacking windows machines to prove that linux is better ( no need for prove but i
 </p>
 
 ### Environments & skills
-![Python](https://img.shields.io/badge/Python-0a0f0d?style=flat-square&logo=python&logoColor=39ff88) ![Bash](https://img.shields.io/badge/Bash-0a0f0d?style=flat-square&logo=gnubash&logoColor=39ff88) ![Docker](https://img.shields.io/badge/Docker-0a0f0d?style=flat-square&logo=docker&logoColor=39ff88) ![VMware](https://img.shields.io/badge/VMware-0a0f0d?style=flat-square&logo=vmware&logoColor=39ff88) ![Wireshark](https://img.shields.io/badge/Wireshark-0a0f0d?style=flat-square&logo=wireshark&logoColor=39ff88) ![Windows](https://img.shields.io/badge/Windows-0a0508?style=flat-square&logo=windows&logoColor=ff2a4a) ![Active Directore](https://img.shields.io/badge/Active_Directory-0a0508?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0a0f0d?style=flat-square&logo=python&logoColor=39ff88) ![Bash](https://img.shields.io/badge/Bash-0a0f0d?style=flat-square&logo=gnubash&logoColor=39ff88) ![VMware](https://img.shields.io/badge/VMware-0a0f0d?style=flat-square&logo=vmware&logoColor=39ff88) ![Wireshark](https://img.shields.io/badge/Wireshark-0a0f0d?style=flat-square&logo=wireshark&logoColor=39ff88) ![Windows](https://img.shields.io/badge/Windows-0a0508?style=flat-square&logo=windows&logoColor=ff2a4a) ![Active Directore](https://img.shields.io/badge/Active_Directory-0a0508?style=flat-square)
